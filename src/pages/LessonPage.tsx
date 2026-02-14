@@ -80,7 +80,6 @@ export default function LessonPage() {
 
       <SectionRenderer
         section={section}
-        lesson={lesson}
       />
 
       <div className="flex items-center justify-between mt-8 pt-4 border-t border-[var(--color-border)]">
@@ -121,7 +120,7 @@ export default function LessonPage() {
   )
 }
 
-function SectionRenderer({ section, lesson }: { section: LessonSection; lesson: { id: string } }) {
+function SectionRenderer({ section }: { section: LessonSection }) {
   const vocabItems = section.items
     ? getVocabularyByIds(section.items)
     : []
